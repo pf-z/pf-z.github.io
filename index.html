@@ -7,6 +7,14 @@
   <title>Pengfei Zhang - Modeling Social Systems Through Networks and Dynamics</title>
 
   <style>
+      /*
+       * 全站 terminal 字体栈只在这里定义一次。
+       * 首屏加载层和后续 Vue 应用共用同一个 token，避免在组件中重复设置。
+       */
+      :root {
+          --font-terminal: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+
       #global-loading {
           position: fixed;
           inset: 0;
@@ -16,7 +24,7 @@
           background: #ffffff;
           color: #0f172a;
           /* 强制使用绝对单位 px，彻底避免依赖 html 根节点的 rem 抖动 */
-          font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+          font-family: var(--font-terminal);
           font-size: 16px;
           font-weight: 600;
           line-height: 1;
@@ -121,8 +129,8 @@
       }
     })()
   </script>
-  <script type="module" crossorigin src="/assets/index-EuqQc_HC.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-Bqp5ZTov.css">
+  <script type="module" crossorigin src="/assets/index-C2PF7taH.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-B0PU7Ipe.css">
 </head>
 
 <body>
